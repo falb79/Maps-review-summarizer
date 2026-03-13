@@ -1,5 +1,4 @@
 # Taqeem (تقييم)
-### AI-Powered Google Maps Review Summarizer
 
 Get the essence of Google Maps reviews with a single click. Taqeem uses AI to condense hundreds of comments into a concise summary in a friendly Saudi dialect, helping you make faster and better decisions.
 
