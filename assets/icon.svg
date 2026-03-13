@@ -1,0 +1,8 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M100 20C72.3858 20 50 42.3858 50 70C50 107.5 100 170 100 170C100 170 150 107.5 150 70C150 42.3858 127.614 20 100 20Z" fill="#059669"/>
+  
+  <circle cx="100" cy="70" r="30" fill="#FBBF24"/>
+  <circle cx="100" cy="70" r="26" stroke="white" stroke-width="2" stroke-dasharray="8 4"/>
+  
+  <path d="M105 65H95C93.8954 65 93 65.8954 93 67V73C93 74.1046 93.8954 75 95 75H97L100 78L103 75H105C106.1046 75 107 74.1046 107 73V67C107 65.8954 106.1046 65 105 65Z" fill="white"/>
+</svg>
